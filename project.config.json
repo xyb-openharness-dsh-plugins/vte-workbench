@@ -1,0 +1,19 @@
+{
+  "packageName": "@xyb-community/vte-workbench",
+  "title": "小栓宝 · 肿瘤相关静脉血栓栓塞与抗凝随访工作台",
+  "repository": "https://github.com/xyb-openharness-dsh-plugins/vte-workbench",
+  "description": "面向肿瘤相关静脉血栓栓塞（VTE：DVT/PE/导管相关性血栓 CRT）患者与抗凝随访的全周期个人健康工作台",
+  "slug": "vte-workbench",
+  "targetUsers": "肿瘤合并深静脉血栓/肺栓塞/输液港血栓患者及家属、肿瘤血液/血管专科随访医师",
+  "scenario": "DVT/PE/CRT 抗凝周期、Khorana/sPESI 原话照录、血小板减少(<50×10⁹/L)抗凝防线、CrCl 肾功适配与 ISTH 出血/Villalta PTS 随访",
+  "completion": "首诊与血栓部位原话、VTE 全景看板、9大指标分组追踪（含5点一图秀与离散散点）、抗凝/滤器记录与临床研究匹配",
+  "coreFlow": [
+    "建档/导入",
+    "DVT/PE/CRT 分型与红旗交接",
+    "D-二聚体/血小板与出血分级一图秀",
+    "LMWH/DOACs 抗凝与滤器记录",
+    "临床研究与科普"
+  ],
+  "layoutMode": "business-first",
+  "businessWidth": 0.68
+}
