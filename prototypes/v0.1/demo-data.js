@@ -603,6 +603,33 @@
       hospitals: [
         { name: '示范中心医院', dept: '肿瘤内科 / 血管外科 VTE 专病门诊', contact: '肿瘤抗凝随访 MDT 团队' }
       ],
+      emergencyHospitals: [
+        { id: 'eh-a-1', group: 'pe_er_icu', rank: 1, name: '示范中心医院（急诊抢救区）', dept: '急诊科 / 呼吸与危重症医学科', doctor: '李志远 主任（PE 绿色通道）', phone: '010-80001201', distanceKm: 3.4, capabilityVerified: true, note: '24 小时 CTPA + 床旁心超 + 肺栓塞溶栓/ECMO 绿色通道' },
+        { id: 'eh-a-2', group: 'pe_er_icu', rank: 2, name: '市第一人民医院东院', dept: '急诊抢救与呼吸重症 ICU', doctor: '周海涛 副主任', phone: '010-80002209', distanceKm: 6.8, capabilityVerified: true, note: '24 小时 CTPA 与无创/有创呼吸支持' },
+        { id: 'eh-a-3', group: 'onc_anticoag', rank: 1, name: '示范中心医院肿瘤内科', dept: '胃肠肿瘤与 CAT 抗凝专病门诊', doctor: '陈敏 主任医师', phone: '010-80001305', distanceKm: 3.4, capabilityVerified: true, note: '熟悉 PLT <50 减量与胃癌转化术后 DOACs 桥接' },
+        { id: 'eh-a-4', group: 'vascular_interv', rank: 1, name: '示范中心医院血管外科', dept: '血管外科介入导管室', doctor: '赵建国 主任', phone: '010-80001408', distanceKm: 3.4, capabilityVerified: true, note: 'CDT 导管溶栓、PMT 机械吸栓及可回收 IVCF 置入/取出' },
+        { id: 'eh-a-5', group: 'catheter_port', rank: 1, name: '示范中心医院血管通路中心', dept: '静脉输液港与 PICC 专病门诊', doctor: '王静 护士长/血管通路组', phone: '010-80001512', distanceKm: 3.4, capabilityVerified: false, note: '待现场核对周末夜间急诊维护时段' }
+      ],
+      scoreInputs: {
+        date: '2026-11-27',
+        tumorRisk: '2',
+        plt: 210,
+        hb: 126,
+        wbc: 6.4,
+        bmi: 21.8,
+        ageYears: 64,
+        heartRate: 72,
+        sbpMmhg: 124,
+        spo2Pct: 98,
+        crUmol: 104,
+        weightKg: 58,
+        sex: 'male',
+        cardioPulmFlag: '0',
+        asymmetricSwellingFlag: '0',
+        bedriddenSurgeryFlag: '0',
+        hemoptysisFlag: '0',
+        prevVteFlag: '1'
+      },
       savedTrials: [
         { nctId: 'NCT02073682', recordId: 'CTGOV:NCT02073682', tierLabel: '字段都对得上', matchedCount: 3, checkedCount: 3, unknownCount: 1, statusNote: '登记状态，未核实' },
         { nctId: 'NCT05171049', recordId: 'CTGOV:NCT05171049', tierLabel: '字段都对得上', matchedCount: 3, checkedCount: 3, unknownCount: 1, statusNote: '登记状态，未核实' }
@@ -724,9 +751,137 @@
       hospitals: [
         { name: '示范肿瘤中心', dept: '胸部肿瘤科 / 血管通路专病门诊', contact: '肿瘤血栓与输液港随访组' }
       ],
+      emergencyHospitals: [
+        { id: 'eh-b-1', group: 'catheter_port', rank: 1, name: '示范肿瘤中心血管通路门诊', dept: '胸部肿瘤科 / 输液港专病组', doctor: '林晓燕 副主任护师', phone: '021-60008801', distanceKm: 4.1, capabilityVerified: true, note: '专长输液港 CRT 保港四条件评估与超声定位维护' },
+        { id: 'eh-b-2', group: 'onc_anticoag', rank: 1, name: '示范肿瘤中心胸部肿瘤科', dept: '肺癌靶向与抗凝 MDT 门诊', doctor: '吴振华 主任医师', phone: '021-60008812', distanceKm: 4.1, capabilityVerified: true, note: '奥希替尼联合阿哌沙班 DDI 药学核对' },
+        { id: 'eh-b-3', group: 'pe_er_icu', rank: 1, name: '示范胸科医院急诊科', dept: '急诊呼吸重症监护室', doctor: '孙立伟 主任', phone: '021-60009120', distanceKm: 5.9, capabilityVerified: true, note: '24 小时 CTPA 与急性 PE 抢救通道' },
+        { id: 'eh-b-4', group: 'vascular_interv', rank: 1, name: '示范综合医院血管外科', dept: '上肢/下肢深静脉介入组', doctor: '刘明远 副主任', phone: '021-60007730', distanceKm: 7.5, capabilityVerified: false, note: '待复核夜间介入值班电话' }
+      ],
+      scoreInputs: {
+        date: '2026-11-27',
+        tumorRisk: '1',
+        plt: 196,
+        hb: 130,
+        wbc: 7.1,
+        bmi: 22.8,
+        ageYears: 54,
+        heartRate: 74,
+        sbpMmhg: 118,
+        spo2Pct: 98,
+        crUmol: 62,
+        weightKg: 56,
+        sex: 'female',
+        cardioPulmFlag: '0',
+        asymmetricSwellingFlag: '0',
+        bedriddenSurgeryFlag: '0',
+        hemoptysisFlag: '0',
+        prevVteFlag: '1'
+      },
       savedTrials: [
         { nctId: 'NCT04354155', recordId: 'CTGOV:NCT04354155', tierLabel: '字段都对得上', matchedCount: 4, checkedCount: 4, unknownCount: 1, statusNote: '登记状态，未核实' },
         { nctId: 'NCT03045406', recordId: 'CTGOV:NCT03045406', tierLabel: '字段都对得上', matchedCount: 3, checkedCount: 3, unknownCount: 1, statusNote: '登记状态，未核实' }
+      ]
+    }
+  ]
+
+  var EMERGENCY_HOSPITAL_GROUPS = [
+    { key: 'pe_er_icu', label: '肺栓塞急诊溶栓与呼吸重症组' },
+    { key: 'vascular_interv', label: '血管外科介入取栓与 IVCF 滤器组' },
+    { key: 'onc_anticoag', label: '肿瘤抗凝与血小板管理组' },
+    { key: 'catheter_port', label: '血管通路与输液港保港中心' }
+  ]
+
+  var VTE_INTERVENTION_PATHWAYS = [
+    {
+      key: 'DOAC_LMWH',
+      title: '规范抗凝与 PLT <50 阶梯减量路径',
+      subtitle: 'LMWH（依诺肝素/达肝素）与 DOACs（阿哌沙班/艾多沙班/利伐沙班）',
+      badge: '一线基础抗凝',
+      linkedGroup: 'onc_anticoag',
+      dims: {
+        indication: '无血流动力学不稳定及活动性大出血的 DVT / PE / CRT 一线标准抗凝',
+        bleedingRisk: '消化道/泌尿道未切除原发灶优先 LMWH 或阿哌沙班，警惕 ISTH 2–3 级出血',
+        pltThreshold: 'PLT ≥50 全量；25–49 停 DOACs 改 50% LMWH；<25 暂停抗凝',
+        renalRule: 'CrCl 30–50 艾多沙班减半至 30 mg qd；<30 禁用部分 DOACs，LMWH 改 q24h',
+        durationWindow: '至少 3–6 个月；活动性肿瘤或持续化疗/靶向期延长二级预防',
+        monitoringKey: 'PLT、Hb、抗 Xa 活性、CrCl (Cockcroft-Gault)、CYP3A4/P-gp DDI'
+      },
+      reminders: [
+        'PLT 跌破 50×10⁹/L 窗口时严禁继续全量 DOACs，须立即联系主诊医生按阶梯核对减量',
+        '每次更换靶向/化疗或联用抗真菌药前，须核对 CYP3A4 与 P-gp 药物相互作用'
+      ],
+      doctorQuestions: [
+        '当前原发灶出血风险与 CrCl 数值下，更适合继续 LMWH 还是转换/减量 DOACs？',
+        '抗凝满 3–6 个月且超声完全再通后，延长维持阶段的最小有效剂量如何确定？'
+      ]
+    },
+    {
+      key: 'THROMBOLYSIS_CDT',
+      title: '系统溶栓与导管介入取栓 CDT/PMT',
+      subtitle: '高危/中高危肺栓塞或股青肿等危及肢体/生命急症路径',
+      badge: '急诊抢救路径',
+      linkedGroup: 'pe_er_icu',
+      dims: {
+        indication: '高危 PE（休克/低血压 SBP <90 mmHg）、难治性低氧或急性股青肿威胁肢体存活',
+        bleedingRisk: '高出血风险；须严格排除近期颅内出血、脑转移出血及消化道活动性大出血',
+        pltThreshold: '操作前常规要求 PLT ≥50–80×10⁹/L 且凝血/纤维蛋白原在安全窗',
+        renalRule: '介入造影剂须评估 CrCl 与水化保护，防止顺铂/造影剂叠加急性肾损伤',
+        durationWindow: '症状/休克发生后黄金数小时至 14 天急性窗内评估，越早血管再通获益越大',
+        monitoringKey: 'SpO₂、静息心率、收缩压、NT-proBNP、cTnI、RV/LV 比值及穿刺点出血'
+      },
+      reminders: [
+        '突发胸痛、呼吸困难、咯血或晕厥属于急诊红旗，请立即拨打 120 前往具备 24h CTPA 与抢救能力的医院',
+        '携带既往脑转移/胃肠道原发灶出血史清单，供急诊与介入医生评估溶栓禁忌'
+      ],
+      doctorQuestions: [
+        '目前右心负荷（RV/LV、cTnI、NT-proBNP）与氧合变化是否需要启动导管介入或半量溶栓评估？',
+        '肿瘤既往病灶是否构成全身系统溶栓的绝对或相对禁忌？'
+      ]
+    },
+    {
+      key: 'IVCF_BRIDGE',
+      title: '可回收下腔静脉滤器 IVCF 过渡与 2-8 周取出窗',
+      subtitle: '急性近端 DVT/PE 合并抗凝绝对禁忌时的临时机械拦截桥接',
+      badge: '临时桥接防线',
+      linkedGroup: 'vascular_interv',
+      dims: {
+        indication: '急性近端 DVT/PE（尤其 2–4 周内）伴活动性大出血、PLT <25 暂停抗凝或急诊大手术前',
+        bleedingRisk: '滤器本身不抗凝，但长期留置可能致下腔静脉血栓、滤器倾斜或穿孔',
+        pltThreshold: '常用于 PLT <25–30×10⁹/L 无法安全抗凝的极端窗口期',
+        renalRule: '置入与取出需少量造影剂，术前核对 SCr 与 CrCl 水化方案',
+        durationWindow: '一旦恢复安全抗凝，务必在 2–8 周最佳取出窗内预约血管外科取出可回收滤器',
+        monitoringKey: '滤器置入日期、2–8 周取出倒计时、下肢回流与恢复抗凝时间点'
+      },
+      reminders: [
+        '可回收滤器不是终身植入物，恢复安全抗凝后应及时联系血管外科评估取出窗口',
+        '在恢复足量抗凝前，滤器仅阻挡大块肺栓塞，仍需关注下肢深静脉血栓进展'
+      ],
+      doctorQuestions: [
+        '当前血小板或出血情况稳定后，何时可以重启半量/全量抗凝并安排取出 IVCF 滤器？',
+        '本次置入的可回收滤器型号与最长安全留置期限是多少周？'
+      ]
+    },
+    {
+      key: 'CRT_KEEP_PORT',
+      title: '输液港/PICC 导管血栓保港抗凝与拔管四条件',
+      subtitle: '中心静脉导管相关性血栓（CRT）保留通路标准核对路径',
+      badge: '保港专护路径',
+      linkedGroup: 'catheter_port',
+      dims: {
+        indication: '输液港（Port）或 PICC 周围锁骨下/腋静脉附壁血栓，仍需保留通路完成抗肿瘤治疗',
+        bleedingRisk: '标准抗凝下整体出血可控；拔管前需确认无活动性出血且血栓趋稳',
+        pltThreshold: 'PLT ≥50 可规范全量保港抗凝；PLT 25–49 须切换减半 LMWH 严密护航',
+        renalRule: '根据 CrCl 适配阿哌沙班/艾多沙班或 LMWH 剂量，合并肾衰优先调整 LMWH',
+        durationWindow: '保留期间持续抗凝；若拔除导管，拔管前后抗凝至少覆盖满 3 个月',
+        monitoringKey: '双上臂周径差（鹰嘴上 10cm）、抽回血通畅度、CAJ 尖端位置、有无发热/局部红肿'
+      },
+      reminders: [
+        'NCCN 保港四条件缺一不可：①仍需使用 ②抽回血/推注通畅 ③尖端位于 CAJ 正常 ④无导管相关性感染',
+        '若出现寒战高热、港体局部红肿流脓或上腔静脉压迫肿胀加重，须立即就医评估拔管与抗感染'
+      ],
+      doctorQuestions: [
+        '目前四项保港条件是否全部满足，本周期靶向/化疗能否继续通过该输液港安全给药？',
+        '将来治疗结束准备拔除输液港前，抗凝药需要提前多少小时暂停及拔管后还要维持多久？'
       ]
     }
   ]
@@ -736,6 +891,8 @@
     METRIC_GROUPS: METRIC_GROUPS,
     METRIC_DEFS: METRIC_DEFS,
     TRIAL_SAMPLES: TRIAL_SAMPLES,
+    EMERGENCY_HOSPITAL_GROUPS: EMERGENCY_HOSPITAL_GROUPS,
+    VTE_INTERVENTION_PATHWAYS: VTE_INTERVENTION_PATHWAYS,
     profiles: profiles
   }
 })(typeof window !== 'undefined' ? window : globalThis)
